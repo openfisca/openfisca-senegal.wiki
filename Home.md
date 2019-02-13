@@ -211,7 +211,7 @@ La **troisième modification** est l’introduction de la contribution globale f
 
 En aucun cas, le montant de la contribution globale foncière ne peut être inférieur à 50 000 FCFA. 
 
-I.2. Taxes indirectes avant et après la réforme de 2012
+### Taxes indirectes avant et après la réforme de 2012
 
 Le tableau 3.8 montre les modifications de la fiscalité indirecte. 
 
