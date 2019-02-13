@@ -182,7 +182,8 @@ En aucun cas, le montant de la contribution globale foncière ne peut être inf�
 
 I.2. Taxes indirectes avant et après la réforme de 2012
 
-Le tableau 3.8 montre les modifications de la fiscalité indirecte. Les changements ont essentiellement porté sur les droits d’accise et les droits de douane. Les modifications des taux des droits d’accise vont dans le sens d’une hausse puisque le taux des taxes spécifiques sur le tabac passe de 20% à 40 et la taxe d’accise sur les boissons alcoolisées passe de 30% à 40%. En revanche, les taux pour les droits de douanes augmentent pur certains produits alors que pour d’autres les taux baissent. Les produits concernés par la baisse des droits de douane sont par exemple les huiles raffinés, les ovins et bovins sur pied. Les droits de douanes sur le riz importé, le poisson frais ainsi que la pâtisserie de conservation  ont quant à eux augmenté. L’ensemble des taxes sur les produits sont présentés de manière détaillée en annexe dans le tableau A11.  
+Le tableau 3.8 montre les modifications de la fiscalité indirecte. Les changements ont essentiellement porté sur les droits d’accise et les droits de douane. Les modifications des taux des droits d’accise vont dans le sens d’une hausse puisque le taux des taxes spécifiques sur le tabac passe de 20% à 40% et la taxe d’accise sur les boissons alcoolisées passe de 30% à 40%. En revanche, les taux pour les droits de douanes augmentent pur certains produits alors que pour d’autres les taux baissent. Les produits concernés par la baisse des droits de douane sont par exemple les huiles raffinés, les ovins et bovins sur pied. Les droits de douanes sur le riz importé, le poisson frais ainsi que la pâtisserie de conservation  ont quant à eux augmenté. L’ensemble des taxes sur les produits sont présentés de manière détaillée en annexe dans le tableau A11.
+ 
 Tableau 3.8 : Synthèse des modifications des taxes indirectes
 
 
