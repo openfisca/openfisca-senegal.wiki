@@ -228,7 +228,7 @@ Tableau 3.8 : Synthèse des modifications des taxes indirectes
 
 | Taxe sur la Valeur Ajoutée (TVA) 	| Avant 	| Après 	|
 |---------------------------------------------------------------------------------------	|-------	|-------	|
-| **Inchangé **	| 18% 	| 18% 	|
+| **Inchangé**	| 18% 	| 18% 	|
 | Droits d’Accise 	| Avant 	| Après 	|
 | **En hausse** 	|  	|  	|
 | Café et thé 	| 3,80% 	| 5% 	|
