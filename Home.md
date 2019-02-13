@@ -42,7 +42,7 @@ Tableau 3.1 : Impôt minimum forfaitaire
 
 L’impôt sur les revenus des personnes physiques est calculé sur la base du revenu imposable global du contribuable constitué par les revenus fonciers, les bénéfices industriels et commerciaux, les bénéfices non commerciaux et revenus assimilés, les bénéfices de l’exploitation agricole, les revenus des capitaux mobiliers ainsi que les salaires et retraites. 
 
-**Trois modifications majeures ont été introduites à la suite de la réforme. **
+**Trois modifications majeures ont été introduites à la suite de la réforme.
 
 La **première modification** est relative au calcul de l’impôt sur les salaires et les retraites. 
 
