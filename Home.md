@@ -4,18 +4,18 @@
 
 Le Code Général des Impôts (CGI) qui est en vigueur est celui du 31 décembre 2012 adopté suite à la réforme fiscale de 2013. Cependant, les données de l'ESPS-2011 que nous mobilisons pour évaluer la politique fiscale sont collectées en 2011 c'est-à-dire au moment où c'est le CGI de 2007 qui était en vigueur. Il est important de décrire aussi ce dernier code pour pouvoir reconstituer le revenu avant imposition pour pouvoir simuler le CGI de 2013 qui est en vigueur. C'est pour ça que dans la suite, nous adoptons une démarche qui présente la réforme fiscale afin d'avoir des éléments des deux codes fiscales.
 
-I.	Présentation synthétique de la réforme fiscale
+## Présentation synthétique de la réforme fiscale
 
-I.1. Taxes directes
+### Taxes directes
 
 Les taxes directes comprennent l’impôt prélevé sur les sociétés et l’impôt sur les revenus des personnes physiques. Ces deux types d’impôt sont présentés par la suite :
 
-- Impôt sur les sociétés
++ Impôt sur les sociétés
 
 L’impôt sur les sociétés s’applique sur les bénéfices (article 4, CGI 2012):
-*  des sociétés anonymes 
-*  des sociétés à responsabilité limitée à l’exception des sociétés unipersonnelles à responsabilité limitée où l’associé unique est une personne physique (article 4, CGI 2012)
-* des sociétés civiles ou les établissements publics qui se livrent à une activité de caractère industriel ou commercial (article 4, CGI 2012) sont également soumises à cet impôt. 
+1.  des sociétés anonymes 
+2.  des sociétés à responsabilité limitée à l’exception des sociétés unipersonnelles à responsabilité limitée où l’associé unique est une personne physique (article 4, CGI 2012)
+3. des sociétés civiles ou les établissements publics qui se livrent à une activité de caractère industriel ou commercial (article 4, CGI 2012) sont également soumises à cet impôt. 
 
 En revanche, les sociétés qui poursuivent un objectif social sont exemptées de l’impôt sur les sociétés (voir article 5 du CGI 2012). 
 
@@ -38,11 +38,11 @@ Tableau 3.1 : Impôt minimum forfaitaire
 | Au-delà de 500 000 000 | 1 000 000 |
 
 
-- Impôt sur le revenu des personnes physiques (IRPP)
+### Impôt sur le revenu des personnes physiques (IRPP)
 
 L’impôt sur les revenus des personnes physiques est calculé sur la base du revenu imposable global du contribuable constitué par les revenus fonciers, les bénéfices industriels et commerciaux, les bénéfices non commerciaux et revenus assimilés, les bénéfices de l’exploitation agricole, les revenus des capitaux mobiliers ainsi que les salaires et retraites. 
 
-**Trois modifications majeures ont été introduites à la suite de la réforme.
+**Trois modifications majeures ont été introduites à la suite de la réforme.**
 
 La **première modification** est relative au calcul de l’impôt sur les salaires et les retraites. 
 
