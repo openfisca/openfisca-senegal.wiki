@@ -22,7 +22,7 @@ L’impôt sur les sociétés s’applique sur les bénéfices des sociétés an
 
 
 Tableau 3.1 : Impôt minimum forfaitaire
-|------------------------------------------|------------------|
+
 |Chiffre d'affaires hors taxe (Francs CFA) |Tarif (Francs CFA)|
 |-------------------------------------------|-----------------|
 |Jusqu'à 250 000 000 | 500 000 |
