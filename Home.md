@@ -41,8 +41,7 @@ Trois modifications majeures ont été introduites à la suite de la réforme. L
 
 Tableau 3.2 : Droit progressif
 
-| Avant la réforme  | Après la réforme  |
-| Tranche de revenu par parts (FCFA) | Taux (%) | Tranche de revenu (FCFA) | Taux (%) |
+| Tranche de revenu par parts avant la réforme (FCFA) | Taux (%) | Tranche de revenu après la réforme (FCFA) | Taux (%) |
 |------------------|--|------------------|--|
 | 0 à 600 000 | 0 | 0 à 630 000 | 0 |
 | 600 001 à 890 000 | 18 | 630 001 à 1 500 000 | 20 |
