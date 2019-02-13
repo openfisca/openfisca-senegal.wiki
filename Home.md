@@ -46,12 +46,26 @@ L’impôt sur les revenus des personnes physiques est calculé sur la base du r
 
 La **première modification** est relative au calcul de l’impôt sur les salaires et les retraites. 
 
-Dans le CGI de 2007, l’IRPP sur les salaires représente la somme d’un droit proportionnel et d’un droit progressif (article 104, CGI 2007). Le droit proportionnel est différent selon le type de revenu. Il est fixé à 0% pour les salaires inférieurs à 700 000 FCFA et à 11% pour les salaires supérieurs qui dépassent 700 000 FCFA. Ce taux est par ailleurs de 20% pour les revenus fonciers. 
+Dans le CGI de 2007, l’IRPP sur les salaires représente la somme d’un droit proportionnel et d’un droit progressif (article 104, CGI 2007). 
 
-En ce qui concerne les revenus des capitaux, il est prélevé un taux de 10% pour les produits des actions, parts sociales et parts d’intérêts des sociétés civiles, 13% pour les obligations, 15% pour les lots, 16% pour les autres revenus notamment les jetons de présence et autres rémunérations d’administrateurs ainsi que les revenus des créances, dépôts et cautionnements et 8% pour les intérêts, arrérages et autres produits des comptes de dépôts et des comptes courants ouverts dans une banque, un agent de change, un courtier valeurs mobilières et des comptables du trésor.
+Le droit proportionnel est différent selon le type de revenu. Il est fixé à:
+* 0% pour les salaires inférieurs à 700 000 FCFA
+* 11% pour les salaires supérieurs qui dépassent 700 000 FCFA. 
+* 20% pour les revenus fonciers. 
 
+En ce qui concerne les revenus des capitaux, il est prélevé un taux de:
+* 10% pour les produits des actions, parts sociales et parts d’intérêts des sociétés civiles, 
+* 13% pour les obligations, 15% pour les lots, 
+* 16% pour les autres revenus notamment les jetons de présence et autres rémunérations d’administrateurs ainsi que les revenus des créances, dépôts et cautionnements
+* 8% pour les intérêts, arrérages et autres produits des comptes de dépôts et des comptes courants ouverts dans une banque, un agent de change, un courtier valeurs mobilières et des comptables du trésor.
 
-Dans le CGI de 2012, le droit proportionnel est supprimé. L’IRPP sur les salaires est uniquement calculé sur la base d’un droit progressif. Ensuite, le barème de ce droit est différent d’un code à un autre. Dans l’ancien code, le barème du droit progressif est appliqué au salaire imposable divisé par un certain nombre de parts en fonction de la situation familiale (article 105, CGI 2007). Dans le CGI de 2012 (article 173, CGI 2012) par contre, le barème est appliqué directement au salaire imposable avec notamment moins de tranches (tableau 3.2). 
+Dans le CGI de 2012, le droit proportionnel est supprimé. 
+
+L’IRPP sur les salaires suivant le CGI 2012  est uniquement calculé sur la base d’un droit progressif. Le barème de ce droit est différent de celui du CGI 2007. 
+
+* Dans l’ancien code (CGI 2007), le barème du droit progressif est appliqué au salaire imposable divisé par un certain nombre de parts en fonction de la situation familiale (article 105, CGI 2007). 
+
+* Dans le CGI de 2012 (article 173, CGI 2012) par contre, le barème est appliqué directement au salaire imposable avec notamment moins de tranches (tableau 3.2). 
 
 Tableau 3.2 : Droit progressif
 
@@ -71,7 +85,11 @@ Tableau 3.2 : Droit progressif
 |NB: le montant de l’impôt ne peut excéder 50% du revenu imposable en aucun cas.| |NB : le montant de l’impôt ne peut excéder 40% du revenu imposable en aucun cas.|
 Source : DGID/MEF
 
-Enfin, les charges de famille sont prises en compte différemment dans le calcul de l’IRPP sur les salaires dans le nouveau code. Avant la réforme (art 105, CGI 2007), la prise en compte des charges de famille consiste à diviser le salaire imposable par le nombre de parts compte tenu de la situation de famille. Alors qu’après la réforme (art 174, CGI 2012), un taux de réduction sur le montant d’impôt (avec des bornes min et max) est appliqué en fonction du nombre de parts. Le nombre de parts ne peut excéder 5. 
+Enfin, les charges de famille sont prises en compte différemment dans le calcul de l’IRPP sur les salaires dans le nouveau code. 
+
+* Avant la réforme (art 105, CGI 2007), la prise en compte des charges de famille consiste à diviser le salaire imposable par le nombre de parts compte tenu de la situation de famille. 
+
+* Alors qu’après la réforme (art 174, CGI 2012), un taux de réduction sur le montant d’impôt (avec des bornes min et max) est appliqué en fonction du nombre de parts. Le nombre de parts ne peut excéder 5. 
 
 Le tableau 3.4 présente les taux de réduction d’impôt introduits à la suite de la réforme. 
 
@@ -98,7 +116,13 @@ Tableau 3.3: Taux de réduction d’impôt pour charges de famille
 |Célibataire ou divorcé ayant 8 enfants en charge |5 | 45 | 800 000 | 3 180 000 |
 |NB : Le salaire imposable est obtenu après déduction : abattement proportionnel de 13,2% (pour cotisations obligatoires voir article 99 b. CGI 2007) et abattement forfaitaire de 700 000 FCFA pour le droit proportionnel (voir art 111, CGI 2007). Pour les pensions de retraite l'abattement est égal à 1/3 de la pension (voir art 96 CGI 2007)|  | NB : Le salaire imposable est obtenu après déduction : abattement proportionnel de 30% avec un plafond de 900 000 fcfa  (pour cotisations obligatoires voir article 168 b. CGI 2012)
 
-La **deuxième modification** concerne la contribution globale unique (CGU) qui est un impôt prévu pour les catégories de contribuables dont le niveau d’activité est modeste. Cette taxe est un impôt synthétique représentatif de toutes les obligations fiscales (impôt sur le revenu, impôt du minimum fiscal, contribution des patentes, taxe sur la valeur ajoutée, etc.).  Les contribuables éligibles au régime de la CGU sont les personnes physiques dont le chiffre d’affaire annuel n’excède pas 50 millions FCFA ou 25 millions FCFA selon la nature de leur activité (tableau 3.4 à 3.6). Avant la réforme, la CGU représentait une taxe forfaitaire variant selon la tranche de chiffre d’affaire. La réforme a non seulement simplifié le prélèvement de la CGU en diminuant le nombre de tranches mais également le prélèvement est effectué en proportion du chiffre d’affaire.
+La **deuxième modification** concerne la contribution globale unique (CGU) qui est un impôt prévu pour les catégories de contribuables dont le niveau d’activité est modeste. 
+
+* Cette taxe est un impôt synthétique représentatif de toutes les obligations fiscales (impôt sur le revenu, impôt du minimum fiscal, contribution des patentes, taxe sur la valeur ajoutée, etc.).  
+
+* Les contribuables éligibles au régime de la CGU sont les personnes physiques dont le chiffre d’affaire annuel n’excède pas 50 millions FCFA ou 25 millions FCFA selon la nature de leur activité (tableau 3.4 à 3.6). 
+
+* Avant la réforme, la CGU représentait une taxe forfaitaire variant selon la tranche de chiffre d’affaire (art 74a, 77 bis, 77 ter, CGI 2007). La réforme a non seulement simplifié le prélèvement de la CGU en diminuant le nombre de tranches mais également le prélèvement est effectué en proportion du chiffre d’affaire (art. 134, 141, CGI 2012).
 
 Tableau 3.4 : Contribution globale unique (CGU) des prestataires de service
 
@@ -182,13 +206,22 @@ La **troisième modification** est l’introduction de la contribution globale f
 * 10% pour la catégorie de 1 800 001 à 2 100 000FCFA
 
 * 12% pour la catégorie de 2 100 001 à 2 400 000 FCFA
+
 * 14% pour la catégorie de 2 400 001 à 3 000 000 FCFA
 
 En aucun cas, le montant de la contribution globale foncière ne peut être inférieur à 50 000 FCFA. 
 
 I.2. Taxes indirectes avant et après la réforme de 2012
 
-Le tableau 3.8 montre les modifications de la fiscalité indirecte. Les changements ont essentiellement porté sur les droits d’accise et les droits de douane. Les modifications des taux des droits d’accise vont dans le sens d’une hausse puisque le taux des taxes spécifiques sur le tabac passe de 20% à 40% et la taxe d’accise sur les boissons alcoolisées passe de 30% à 40%. En revanche, les taux pour les droits de douanes augmentent pur certains produits alors que pour d’autres les taux baissent. Les produits concernés par la baisse des droits de douane sont par exemple les huiles raffinés, les ovins et bovins sur pied. Les droits de douanes sur le riz importé, le poisson frais ainsi que la pâtisserie de conservation  ont quant à eux augmenté. L’ensemble des taxes sur les produits sont présentés de manière détaillée en annexe dans le tableau A11.
+Le tableau 3.8 montre les modifications de la fiscalité indirecte. 
+
+* Les changements ont essentiellement porté sur les droits d’accise et les droits de douane. 
+
+* Les modifications des taux des droits d’accise vont dans le sens d’une hausse puisque le taux des taxes spécifiques sur le tabac passe de 20% à 40% et la taxe d’accise sur les boissons alcoolisées passe de 30% à 40%. 
+
+* En revanche, les taux pour les droits de douanes augmentent pur certains produits alors que pour d’autres les taux baissent. Les produits concernés par la baisse des droits de douane sont par exemple les huiles raffinés, les ovins et bovins sur pied. Les droits de douanes sur le riz importé, le poisson frais ainsi que la pâtisserie de conservation  ont quant à eux augmenté. 
+
+* L’ensemble des taxes sur les produits sont présentés de manière détaillée en annexe dans le tableau A11.
  
 Tableau 3.8 : Synthèse des modifications des taxes indirectes
 
