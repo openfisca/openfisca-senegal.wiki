@@ -229,13 +229,19 @@ Tableau 3.8 : Synthèse des modifications des taxes indirectes
 | Taxe sur la Valeur Ajoutée (TVA) 	| Avant 	| Après 	|
 |---------------------------------------------------------------------------------------	|-------	|-------	|
 | **Inchangé**	| 18% 	| 18% 	|
+
+
 | Droits d’Accise 	| Avant 	| Après 	|
+|---------------------------------------------------------------------------------------	|-------	|-------	|
 | **En hausse** 	|  	|  	|
 | Café et thé 	| 3,80% 	| 5% 	|
 | Bière, autres boissons alcoolisées et malt 	| 30% 	| 40% 	|
 | Tabac-cigarettes 	| 20% 	| 40% 	|
 | Gasoil, essence ordinaire, super carburant 	| 16% 	| 18% 	|
+
+
 | Droits de Douanes 	| Avant 	| Après 	|
+|---------------------------------------------------------------------------------------	|-------	|-------	|
 | **En baisse** 	|  	|  	|
 | Huile raffinée végétale (arachide, coton, colza) 	| 22% 	| 7% 	|
 | Ovins sur pied 	| 22% 	| 12% 	|
