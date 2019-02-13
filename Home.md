@@ -33,11 +33,21 @@ Tableau 3.1 : Impôt minimum forfaitaire
 
 L’impôt sur les revenus des personnes physiques est calculé sur la base du revenu imposable global du contribuable constitué par les revenus fonciers, les bénéfices industriels et commerciaux, les bénéfices non commerciaux et revenus assimilés, les bénéfices de l’exploitation agricole, les revenus des capitaux mobiliers ainsi que les salaires et retraites. 
 
-Dans le CGI de 2007, l’IRPP représente la somme d’un droit proportionnel et d’un droit progressif. Le droit proportionnel est différent selon le type de revenu. Il est fixé à 0% pour les salaires inférieurs à 700 000 FCFA et à 11% pour les salaires supérieurs qui dépassent 700 000 FCFA. Ce taux est par ailleurs de 20% pour les revenus fonciers. 
+
+Dans le CGI de 2007, l’IRPP représente la somme d’un droit proportionnel et d’un droit progressif (article 104, CGI 2007). Le droit proportionnel est différent selon le type de revenu. Il est fixé à 0% pour les salaires inférieurs à 700 000 FCFA et à 11% pour les salaires supérieurs qui dépassent 700 000 FCFA. Ce taux est par ailleurs de 20% pour les revenus fonciers. 
 
 En ce qui concerne les revenus des capitaux, il est prélevé un taux de 10% pour les produits des actions, parts sociales et parts d’intérêts des sociétés civiles, 13% pour les obligations, 15% pour les lots, 16% pour les autres revenus notamment les jetons de présence et autres rémunérations d’administrateurs ainsi que les revenus des créances, dépôts et cautionnements et 8% pour les intérêts, arrérages et autres produits des comptes de dépôts et des comptes courants ouverts dans une banque, un agent de change, un courtier valeurs mobilières et des comptables du trésor.
 
-Trois modifications majeures ont été introduites à la suite de la réforme. La première est relative au calcul de l’impôt sur le revenu des personnes physiques (IRPP). D’abord, le droit proportionnel est supprimé. Dans le CGI de 2012, l’IRPP est uniquement calculé sur la base d’un droit progressif. Ensuite, le barème de ce droit est différent d’un code à un autre. Dans l’ancien code, le barème du droit progressif est appliqué au revenu imposable divisé par un certain nombre de parts en fonction de la situation familiale. Dans le CGI de 2012 en revanche, le barème est appliqué directement au revenu imposable avec notamment moins de tranches (tableau 3.2). 
+Trois modifications majeures ont été introduites à la suite de la réforme. 
+
+La première est relative au calcul de l’impôt sur les salaires et les retraites. 
+
+Dans le CGI de 2007, l’IRPP sur les salaires représente la somme d’un droit proportionnel et d’un droit progressif (article 104, CGI 2007). Le droit proportionnel est différent selon le type de revenu. Il est fixé à 0% pour les salaires inférieurs à 700 000 FCFA et à 11% pour les salaires supérieurs qui dépassent 700 000 FCFA. Ce taux est par ailleurs de 20% pour les revenus fonciers. 
+
+En ce qui concerne les revenus des capitaux, il est prélevé un taux de 10% pour les produits des actions, parts sociales et parts d’intérêts des sociétés civiles, 13% pour les obligations, 15% pour les lots, 16% pour les autres revenus notamment les jetons de présence et autres rémunérations d’administrateurs ainsi que les revenus des créances, dépôts et cautionnements et 8% pour les intérêts, arrérages et autres produits des comptes de dépôts et des comptes courants ouverts dans une banque, un agent de change, un courtier valeurs mobilières et des comptables du trésor.
+
+
+Dans le CGI de 2012, le droit proportionnel est supprimé. L’IRPP sur les salaires est uniquement calculé sur la base d’un droit progressif. Ensuite, le barème de ce droit est différent d’un code à un autre. Dans l’ancien code, le barème du droit progressif est appliqué au salaire imposable divisé par un certain nombre de parts en fonction de la situation familiale (article 105, CGI 2007). Dans le CGI de 2012 (article 173, CGI 2012) en revanche, le barème est appliqué directement au salaire imposable avec notamment moins de tranches (tableau 3.2). 
 
 Tableau 3.2 : Droit progressif
 
@@ -57,11 +67,11 @@ Tableau 3.2 : Droit progressif
 |NB: le montant de l’impôt ne peut excéder 50% du revenu imposable en aucun cas.| |NB : le montant de l’impôt ne peut excéder 40% du revenu imposable en aucun cas.|
 Source : DGID/MEF
 
-Enfin, les charges de famille sont prises en compte différemment dans le calcul de l’IRPP dans le nouveau code. Avant la réforme, la prise en compte des charges de famille consiste à diviser le revenu imposable par le nombre de parts compte tenu de la situation de famille. Alors qu’après la réforme, un taux de réduction sur le montant d’impôt est appliqué en fonction de la situation familiale du contribuable. Le tableau 3.4 présente les taux de réduction d’impôt introduits à la suite de la réforme. 
+Enfin, les charges de famille sont prises en compte différemment dans le calcul de l’IRPP sur les salaires dans le nouveau code. Avant la réforme, la prise en compte des charges de famille consiste à diviser le salaire imposable par le nombre de parts compte tenu de la situation de famille. Alors qu’après la réforme, un taux de réduction sur le montant d’impôt (avec des bornes min et max) est appliqué en fonction de la situation familiale du contribuable. Le tableau 3.4 présente les taux de réduction d’impôt introduits à la suite de la réforme. 
 
 Tableau 3.3: Taux de réduction d’impôt pour charges de famille
 
-| | Nombre de parts | Taux (%) | Minimum | Maximum |
+| | Nombre de parts | Taux de réduction (%) | Montant minimum de réduction | Montant maximum de réduction |
 |--|---|--|--|---|
 |Célibataire, divorcé ou veuf sans enfant en charge | 1 | 0 | 0 | 0 |
 |Marié sans enfant en charge | 1,5 | 10 | 100 000 | 300 000 |
@@ -80,7 +90,7 @@ Tableau 3.3: Taux de réduction d’impôt pour charges de famille
 |Célibataire ou divorcé ayant 7 enfants en charge | 4,5 | 40 | 700 000 | 2 755 000|
 |Marié ou veuf ayant 7 enfants en charge | 5 |45 |800 000 |3 180 000|
 |Célibataire ou divorcé ayant 8 enfants en charge |5 | 45 | 800 000 | 3 180 000 |
-|NB : On augmente 0,5 part par enfants sachant que le nombre de parts total à considérer dans le calcul ne peut dépasser 5.|
+|NB : Le salaire imposable est obtenu après déduction : abattement proportionnel de 13,2% (cotisation obligatoire voir article 99 b. CGI 2007) et abattement forfaitaire de 700 000 FCFA. Pour les pensions de retraite l'abattement est égal à 1/3 de la pension (voir art 96 CGI 2007)| NB : Le salaire imposable est obtenu après déduction : abattement proportionnel de 30% avec un plafond de 900 000 fcfa voir article 168 b. (cotisation obligatoire)
 
 La deuxième modification concerne la contribution globale unique (CGU) qui est un impôt prévu pour les catégories de contribuables dont le niveau d’activité est modeste. Cette taxe est un impôt synthétique représentatif de toutes les obligations fiscales (impôt sur le revenu, impôt du minimum fiscal, contribution des patentes, taxe sur la valeur ajoutée, etc.).  Les contribuables éligibles au régime de la CGU sont les personnes physiques dont le chiffre d’affaire annuel n’excède pas 50 millions FCFA ou 25 millions FCFA selon la nature de leur activité (tableau 3.4 à 3.6). Avant la réforme, la CGU représentait une taxe forfaitaire variant selon la tranche de chiffre d’affaire. La réforme a non seulement simplifié le prélèvement de la CGU en diminuant le nombre de tranches mais également le prélèvement est effectué en proportion du chiffre d’affaire.
 
