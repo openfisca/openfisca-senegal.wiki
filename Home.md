@@ -95,55 +95,20 @@ Tableau 3.3: Taux de réduction d’impôt pour charges de famille
 La **deuxième modification** concerne la contribution globale unique (CGU) qui est un impôt prévu pour les catégories de contribuables dont le niveau d’activité est modeste. Cette taxe est un impôt synthétique représentatif de toutes les obligations fiscales (impôt sur le revenu, impôt du minimum fiscal, contribution des patentes, taxe sur la valeur ajoutée, etc.).  Les contribuables éligibles au régime de la CGU sont les personnes physiques dont le chiffre d’affaire annuel n’excède pas 50 millions FCFA ou 25 millions FCFA selon la nature de leur activité (tableau 3.4 à 3.6). Avant la réforme, la CGU représentait une taxe forfaitaire variant selon la tranche de chiffre d’affaire. La réforme a non seulement simplifié le prélèvement de la CGU en diminuant le nombre de tranches mais également le prélèvement est effectué en proportion du chiffre d’affaire.
 
 Tableau 3.4 : Contribution globale unique (CGU) des prestataires de service
-Avant la reforme
-Après la reforme
-Chiffre d'affaires (FCFA)
-Montant de l'impôt (FCFA)
-Chiffre d'affaires (FCFA)
-Taux d'imposition (%)
- 0 à 330 000
-10 000
-0 à 500 000
-4
-330 001 à 500 000
-20 000
-500 001 à 3 000 000
-5
-500 001 à 1 000 000
-40 000
-3 000 001 à 10 000 000
-6
-1 000 001 à 2 000 000
-80 000
-10 000 001 à 37 000 000
-7
-2 000 001 à 3 000 000
-150 000
-37 000 001 à 50 000 000
-8
-3 000 001 à 5 000 000
-300 000
-
-
-5 000 001 à 7 500 000
-500 000
-
-
-7 500 001 à 10 000 000
-800 000
-
-
-10 000 001 à 15 000 000
-1 200 000
-
-
-15 000 001 à 20 000 000
-1 400 000
-
-
-20 000 001 à 25 000 000
-2 000 000
-
+| Avant la reforme          |                           | Après la reforme          |                       |
+|---------------------------|---------------------------|---------------------------|-----------------------|
+| Chiffre d'affaires (FCFA) | Montant de l'impôt (FCFA) | Chiffre d'affaires (FCFA) | Taux d'imposition (%) |
+| 0 à 330 000               | 10 000                    | 0 à 500 000               | 4                     |
+| 330 001 à 500 000         | 20 000                    | 500 001 à 3 000 000       | 5                     |
+| 500 001 à 1 000 000       | 40 000                    | 3 000 001 à 10 000 000    | 6                     |
+| 1 000 001 à 2 000 000     | 80 000                    | 10 000 001 à 37 000 000   | 7                     |
+| 2 000 001 à 3 000 000     | 150 000                   | 37 000 001 à 50 000 000   | 8                     |
+| 3 000 001 à 5 000 000     | 300 000                   |                           |                       |
+| 5 000 001 à 7 500 000     | 500 000                   |                           |                       |
+| 7 500 001 à 10 000 000    | 800 000                   |                           |                       |
+| 10 000 001 à 15 000 000   | 1 200 000                 |                           |                       |
+| 15 000 001 à 20 000 000   | 1 400 000                 |                           |                       |
+| 20 000 001 à 25 000 000   | 2 000 000                 |                           |                       |
 
 
 Pour les commerçants et producteurs :
