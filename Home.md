@@ -169,11 +169,15 @@ Tableau 3.6 : Contribution globale unique (CGU) des autres catégories de produ
 | 44 000 001 à 47 000 000 	| 1 410 000 	|  	|  	|
 | 47 000 001 à 50 000 000 	| 1 500 000 	|  	|  	|
 
-La **troisième modification** est l’introduction de la contribution globale foncière (CGF) alors qu’elle n’existait pas dans l’ancien code. La CGF permet aux titulaires de revenus modestes de s’acquitter de leurs obligations fiscales. Elle concerne les personnes physiques dont les revenus fonciers n’excèdent pas 3 millions de FCFA. Le tarif de la contribution globale foncière est le suivant :
-•	8% pour la catégorie de 1 000 000 à 1 800 000 FCFA
-•	10% pour la catégorie de 1 800 001 à 2 100 000FCFA
-•	12% pour la catégorie de 2 100 001 à 2 400 000 FCFA
-•	14% pour la catégorie de 2 400 001 à 3 000 000 FCFA
+La **troisième modification** est l’introduction de la contribution globale foncière (CGF) alors qu’elle n’existait pas dans l’ancien code. La CGF permet aux titulaires de revenus modestes de s’acquitter de leurs obligations fiscales. Elle concerne les personnes physiques dont les revenus fonciers n’excèdent pas 3 millions de FCFA. Le tarif de la contribution globale foncière est le suivant:
+
+* 8% pour la catégorie de 1 000 000 à 1 800 000 FCFA
+
+* 10% pour la catégorie de 1 800 001 à 2 100 000FCFA
+
+* 12% pour la catégorie de 2 100 001 à 2 400 000 FCFA
+* 14% pour la catégorie de 2 400 001 à 3 000 000 FCFA
+
 En aucun cas, le montant de la contribution globale foncière ne peut être inférieur à 50 000 FCFA. 
 
 III.2. Taxes indirectes avant et après la réforme de 2012
