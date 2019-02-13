@@ -54,7 +54,7 @@ Tableau 3.2 : Droit progressif
 |7 650 001 à 9 650 000 | 40 | | |
 | 9 650 001 à 12 650 000 | 45 | | |
 | Plus de 12 650 001 | 50 | | |
-|NB: le montant de l’impôt ne peut excéder 50% du revenu imposable en aucun cas.| NB : le montant de l’impôt ne peut excéder 40% du revenu imposable en aucun cas.|
+|NB: le montant de l’impôt ne peut excéder 50% du revenu imposable en aucun cas.| |NB : le montant de l’impôt ne peut excéder 40% du revenu imposable en aucun cas.|
 Source : DGID/MEF
 
 Enfin, les charges de famille sont prises en compte différemment dans le calcul de l’IRPP dans le nouveau code. Avant la réforme, la prise en compte des charges de famille consiste à diviser le revenu imposable par le nombre de parts compte tenu de la situation de famille. Alors qu’après la réforme, un taux de réduction sur le montant d’impôt est appliqué en fonction de la situation familiale du contribuable. Le tableau 3.4 présente les taux de réduction d’impôt introduits à la suite de la réforme. 
