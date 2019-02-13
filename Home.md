@@ -12,14 +12,13 @@ III.1. Taxes directes
 
 Les taxes directes comprennent l’impôt prélevé sur les sociétés et l’impôt sur les revenus des personnes physiques. Ces deux types d’impôt sont présentés par la suite :
 
--Impôt sur les sociétés
+- Impôt sur les sociétés
 
-L’impôt sur les sociétés s’applique sur les bénéfices des sociétés anonymes et des sociétés à responsabilité limitée à l’exception des sociétés unipersonnelles à responsabilité limitée où l’associé unique est une personne physique. De même, les sociétés civiles ou les établissements publics qui se livrent à une activité de caractère industriel ou commercial (voir article 4 du CGI 2007) sont également soumises à cet impôt. En revanche, les sociétés qui poursuivent un objectif social sont exemptées de l’impôt sur les sociétés (voir article 5 du CGI 2007). Les changements intervenus dans le nouveau code concernent le taux de l'impôt sur les sociétés et le calcul de l'impôt minimum forfaitaire. 
+L’impôt sur les sociétés s’applique sur les bénéfices des sociétés anonymes et des sociétés à responsabilité limitée à l’exception des sociétés unipersonnelles à responsabilité limitée où l’associé unique est une personne physique (article 4, CGI 2012). De même, les sociétés civiles ou les établissements publics qui se livrent à une activité de caractère industriel ou commercial (article 4, CGI 2012) sont également soumises à cet impôt. En revanche, les sociétés qui poursuivent un objectif social sont exemptées de l’impôt sur les sociétés (voir article 5 du CGI 2012). Les changements intervenus dans le CGI 2012 par rapport à celui de 2007 concernent le taux de l'impôt sur les sociétés et le calcul de l'impôt minimum forfaitaire. 
 
-1.Le taux d’imposition qui était de 25 % dans l’ancien code est passé à 30 % dans le nouveau code général des impôts. 
+1. Le taux d’imposition qui était de 25 % dans l’ancien code (article 19, CGI 2007) est passé à 30 % dans le nouveau code général des impôts (article 36, CGI 2012). 
 
-2.Lorsque les sociétés et les personnes morales passibles de l’impôt sur le revenu sont déficitaires ou si leurs résultats ne permettent pas de générer un impôt sur les sociétés supérieur à 500 000 francs CFA, un impôt minimum forfaitaire (IMF) sur le chiffre d’affaires hors taxe est appliqué. Il représente 0,5% du chiffre d'affaire hors taxe et ne peut en aucun  cas, être ni inférieur  à 500 000 francs CFA ni supérieur à 5000 000  francs CFA. Dans l'ancien code, l'IMF était un montant  forfaitaire qui varie en fonction du chiffre (tableau 3.1 ). 
-
+2. Lorsque les sociétés et les personnes morales passibles de l’impôt sur le revenu sont déficitaires ou si leurs résultats ne permettent pas de générer un impôt sur les sociétés supérieur à 500 000 francs CFA, un impôt minimum forfaitaire (IMF) sur le chiffre d’affaires hors taxe est appliqué. Il représente 0,5% du chiffre d'affaire hors taxe et ne peut en aucun  cas, être ni inférieur  à 500 000 francs CFA ni supérieur à 5 000 000  francs CFA (articles 38, 39 CGI 2012). Dans l'ancien code (article 24, CGI 2007), l'IMF était un montant  forfaitaire qui varie en fonction du chiffre (tableau 3.1 ). 
 
 Tableau 3.1 : Impôt minimum forfaitaire
 
@@ -29,61 +28,33 @@ Tableau 3.1 : Impôt minimum forfaitaire
 |De 250 000 001 à 500 000 000 | 750 000 |
 | Au-delà de 500 000 000 | 1 000 000 |
 
-Impôt sur le revenu des personnes physiques (IRPP)
 
-L’impôt sur les revenus des personnes physiques est calculé sur la base du revenu imposable global du contribuable constitué par les revenus fonciers, les bénéfices industriels et commerciaux, les bénéfices non commerciaux et revenus assimilés, les bénéfices de l’exploitation agricole, les revenus des capitaux mobiliers ainsi que les salaires et retraites. La détermination du revenu imposable est présentée de manière détaillée dans l’annexe méthodologique. Dans le CGI de 2007, l’IRPP représente la somme d’un droit proportionnel et d’un droit progressif. Le droit proportionnel est différent selon le type de revenu. Il est fixé à 0% pour les salaires inférieurs à 700 000 FCFA et à 11% pour les salaires supérieurs qui dépassent 700 000 FCFA. Ce taux est par ailleurs de 20% pour les revenus fonciers. En ce qui concerne les revenus des capitaux, il est prélevé un taux de 10% pour les produits des actions, parts sociales et parts d’intérêts des sociétés civiles, 13% pour les obligations, 15% pour les lots, 16% pour les autres revenus notamment les jetons de présence et autres rémunérations d’administrateurs ainsi que les revenus des créances, dépôts et cautionnements et 8% pour les intérêts, arrérages et autres produits des comptes de dépôts et des comptes courants ouverts dans une banque, un agent de change, un courtier valeurs mobilières et des comptables du trésor.
+- Impôt sur le revenu des personnes physiques (IRPP)
+
+L’impôt sur les revenus des personnes physiques est calculé sur la base du revenu imposable global du contribuable constitué par les revenus fonciers, les bénéfices industriels et commerciaux, les bénéfices non commerciaux et revenus assimilés, les bénéfices de l’exploitation agricole, les revenus des capitaux mobiliers ainsi que les salaires et retraites. 
+
+Dans le CGI de 2007, l’IRPP représente la somme d’un droit proportionnel et d’un droit progressif. Le droit proportionnel est différent selon le type de revenu. Il est fixé à 0% pour les salaires inférieurs à 700 000 FCFA et à 11% pour les salaires supérieurs qui dépassent 700 000 FCFA. Ce taux est par ailleurs de 20% pour les revenus fonciers. 
+
+En ce qui concerne les revenus des capitaux, il est prélevé un taux de 10% pour les produits des actions, parts sociales et parts d’intérêts des sociétés civiles, 13% pour les obligations, 15% pour les lots, 16% pour les autres revenus notamment les jetons de présence et autres rémunérations d’administrateurs ainsi que les revenus des créances, dépôts et cautionnements et 8% pour les intérêts, arrérages et autres produits des comptes de dépôts et des comptes courants ouverts dans une banque, un agent de change, un courtier valeurs mobilières et des comptables du trésor.
 
 Trois modifications majeures ont été introduites à la suite de la réforme. La première est relative au calcul de l’impôt sur le revenu des personnes physiques (IRPP). D’abord, le droit proportionnel est supprimé. Dans le CGI de 2012, l’IRPP est uniquement calculé sur la base d’un droit progressif. Ensuite, le barème de ce droit est différent d’un code à un autre. Dans l’ancien code, le barème du droit progressif est appliqué au revenu imposable divisé par un certain nombre de parts en fonction de la situation familiale. Dans le CGI de 2012 en revanche, le barème est appliqué directement au revenu imposable avec notamment moins de tranches (tableau 3.2). 
 
 Tableau 3.2 : Droit progressif
-Avant la réforme
-Après la réforme
-Tranche de revenu par parts (FCFA)
-Taux (%)
-Tranche de revenu (FCFA)
-Taux (%)
-0 à 600 000
-0
-0 à 630 000
-0
-600 001 à 890 000
-18
-630 001 à 1 500 000
-20
-890 001 à 1 010 000
-22
-1 500 001 à 4 000 000
-30
-1 010 001 à 1 410 000
-25
-4 000 001 à 8 000 000
-35
-1 410 001 à 2 475 000
-28
-8 000 001 à 13 500 000
-37
-2 475 001 à 3 540 000
-30
-Plus de 13 500 001
-40
-3 540 001 à 7 650 000
-35
 
-
-7 650 001 à 9 650 000
-40
-
-
-9 650 001 à 12 650 000
-45
-
-
-Plus de 12 650 001
-50
-
-
-NB : le montant de l’impôt ne peut excéder 50% du revenu imposable en aucun cas.
-NB : le montant de l’impôt ne peut excéder 40% du revenu imposable en aucun cas.
+| Avant la réforme |  | Après la réforme | |
+| Tranche de revenu par parts (FCFA) | Taux (%) | Tranche de revenu (FCFA) | Taux (%) |
+| 0 à 600 000 | 0 | 0 à 630 000 | 0 |
+| 600 001 à 890 000 | 18 | 630 001 à 1 500 000 | 20 |
+| 890 001 à 1 010 000 | 22 | 1 500 001 à 4 000 000| 30 | 
+| 1 010 001 à 1 410 000 | 25 | 4 000 001 à 8 000 000 | 35 |
+| 1 410 001 à 2 475 000| 28 | 8 000 001 à 13 500 000 |37 |
+| 2 475 001 à 3 540 000 | 30 | | |
+| Plus de 13 500 001 | 40 | | |
+| 3 540 001 à 7 650 000 | 35 | | |
+|7 650 001 à 9 650 000 | 40 | | |
+| 9 650 001 à 12 650 000 | 45 | | |
+| Plus de 12 650 001 | 50 | | |
+|NB: le montant de l’impôt ne peut excéder 50% du revenu imposable en aucun cas.| NB : le montant de l’impôt ne peut excéder 40% du revenu imposable en aucun cas.|
 Source : DGID/MEF
 
 Enfin, les charges de famille sont prises en compte différemment dans le calcul de l’IRPP dans le nouveau code. Avant la réforme, la prise en compte des charges de famille consiste à diviser le revenu imposable par le nombre de parts compte tenu de la situation de famille. Alors qu’après la réforme, un taux de réduction sur le montant d’impôt est appliqué en fonction de la situation familiale du contribuable. Le tableau 3.4 présente les taux de réduction d’impôt introduits à la suite de la réforme. 
@@ -487,4 +458,3 @@ Poisson frais
 Pâtisserie de conservation, biscuits 
 22% 
 37% 
-
