@@ -22,14 +22,12 @@ L’impôt sur les sociétés s’applique sur les bénéfices des sociétés an
 
 
 Tableau 3.1 : Impôt minimum forfaitaire
-Chiffre d'affaires hors taxe (Francs CFA)
-Tarif (Francs CFA)
-Jusqu'à 250 000 000
-500 000
-De 250 000 001 à 500 000 000
-750 000
-Au-delà de 500 000 000
-1 000 000
+------------------------------------------------------------
+Chiffre d'affaires hors taxe (Francs CFA) |Tarif (Francs CFA)
+-------------------------------------------------------------
+Jusqu'à 250 000 000 | 500 000
+De 250 000 001 à 500 000 000 | 750 000
+Au-delà de 500 000 000 |1 000 000
 
 Impôt sur le revenu des personnes physiques (IRPP)
 
