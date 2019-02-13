@@ -8,7 +8,7 @@ I.	Présentation synthétique de la réforme fiscale
 
 La réforme fiscale de 2013 à travers le code général des impôts du 31 décembre 2012 répond à plusieurs insuffisances de l’ancien dispositif fiscal. Parmi ces insuffisances, on peut citer les règles de calcul de l’impôt très complexes et l’existence d’une multitude de régimes dérogatoires disséminés à travers des textes diverses (code minier, code pétrolier, code des investissements, etc.) qui posent des problèmes de lisibilité et de cohérence. Cette reforme concerne les taxes directes, les taxes indirectes ainsi que les taxes sur les activités financières. 
 
-III.1. Taxes directes
+I.1. Taxes directes
 
 Les taxes directes comprennent l’impôt prélevé sur les sociétés et l’impôt sur les revenus des personnes physiques. Ces deux types d’impôt sont présentés par la suite :
 
@@ -180,70 +180,34 @@ La **troisième modification** est l’introduction de la contribution globale f
 
 En aucun cas, le montant de la contribution globale foncière ne peut être inférieur à 50 000 FCFA. 
 
-III.2. Taxes indirectes avant et après la réforme de 2012
+I.2. Taxes indirectes avant et après la réforme de 2012
+
 Le tableau 3.8 montre les modifications de la fiscalité indirecte. Les changements ont essentiellement porté sur les droits d’accise et les droits de douane. Les modifications des taux des droits d’accise vont dans le sens d’une hausse puisque le taux des taxes spécifiques sur le tabac passe de 20% à 40 et la taxe d’accise sur les boissons alcoolisées passe de 30% à 40%. En revanche, les taux pour les droits de douanes augmentent pur certains produits alors que pour d’autres les taux baissent. Les produits concernés par la baisse des droits de douane sont par exemple les huiles raffinés, les ovins et bovins sur pied. Les droits de douanes sur le riz importé, le poisson frais ainsi que la pâtisserie de conservation  ont quant à eux augmenté. L’ensemble des taxes sur les produits sont présentés de manière détaillée en annexe dans le tableau A11.  
 Tableau 3.8 : Synthèse des modifications des taxes indirectes
-Taxe sur la Valeur Ajoutée (TVA)
-Avant 
-Après 
-Inchangé
-18%
-18%
-Droits d’Accise 
-Avant 
-Après 
-En hausse 
- 
- 
-Café et thé
-3,8%
-5%
-Bière, autres boissons alcoolisées et malt 
-30% 
-40% 
-Tabac-cigarettes
-20% 
-40% 
-Gasoil, essence ordinaire, super carburant 
-16% 
-18% 
-Droits de Douanes 
-Avant 
-Après 
-En baisse 
- 
- 
-Huile raffinée végétale (arachide, coton, colza) 
-22% 
-7% 
-Ovins sur pied 
-Bovins sur pied 
-22%
-12%
-Café et thé transformé
-Plantes et fleurs
-22%
-12%
-Produits édités et imprimés 
-12%
-7%
-Pétrole lampant
-12% 
-7% 
-En hausse 
- 
- 
-Riz importé 
-Arachides coques
 
 
-Autres farines, céréales transformées, sons, résidus de meunerie et produits amylacés 
-Grosses réparations 
-7% 
-12% 
-Poisson frais 
-12% 
-22% 
-Pâtisserie de conservation, biscuits 
-22% 
-37% 
+| Taxe sur la Valeur Ajoutée (TVA) 	| Avant 	| Après 	|
+|---------------------------------------------------------------------------------------	|-------	|-------	|
+| Inchangé 	| 18% 	| 18% 	|
+| Droits d’Accise 	| Avant 	| Après 	|
+| En hausse 	|  	|  	|
+| Café et thé 	| 3,80% 	| 5% 	|
+| Bière, autres boissons alcoolisées et malt 	| 30% 	| 40% 	|
+| Tabac-cigarettes 	| 20% 	| 40% 	|
+| Gasoil, essence ordinaire, super carburant 	| 16% 	| 18% 	|
+| Droits de Douanes 	| Avant 	| Après 	|
+| En baisse 	|  	|  	|
+| Huile raffinée végétale (arachide, coton, colza) 	| 22% 	| 7% 	|
+| Ovins sur pied 	| 22% 	| 12% 	|
+| Bovins sur pied 	|  	|  	|
+| Café et thé transformé 	| 22% 	| 12% 	|
+| Plantes et fleurs 	|  	|  	|
+| Produits édités et imprimés 	| 12% 	| 7% 	|
+| Pétrole lampant 	| 12% 	| 7% 	|
+| En hausse 	|  	|  	|
+| Riz importé 	|  	|  	|
+| Arachides coques 	|  	|  	|
+| Autres farines, céréales transformées, sons, résidus de meunerie et produits amylacés 	| 7% 	| 12% 	|
+| Grosses réparations 	|  	|  	|
+| Poisson frais 	| 12% 	| 22% 	|
+| Pâtisserie de conservation, biscuits 	| 22% 	| 37% 	|
