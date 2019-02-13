@@ -221,7 +221,7 @@ Le tableau 3.8 montre les modifications de la fiscalité indirecte.
 
 * En revanche, les taux pour les droits de douanes augmentent pur certains produits alors que pour d’autres les taux baissent. Les produits concernés par la baisse des droits de douane sont par exemple les huiles raffinés, les ovins et bovins sur pied. Les droits de douanes sur le riz importé, le poisson frais ainsi que la pâtisserie de conservation  ont quant à eux augmenté. 
 
-* L’ensemble des taxes sur les produits sont présentés de manière détaillée dans [un fichier csv annexe](https://github.com/openfisca/openfisca-senegal/blob/788c4da99e89cdf1e24fba09b312ce03549ec3f2/taux_taxe_indirect.csv).
+* L’ensemble des taxes sur les produits sont présentés de manière détaillée dans [un fichier csv](https://github.com/openfisca/openfisca-senegal/blob/788c4da99e89cdf1e24fba09b312ce03549ec3f2/taux_taxe_indirect.csv).
  
 Tableau 3.8 : Synthèse des modifications des taxes indirectes
 
