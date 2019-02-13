@@ -239,15 +239,15 @@ Tableau 3.8 : Synthèse des modifications des taxes indirectes
 | En baisse 	|  	|  	|
 | Huile raffinée végétale (arachide, coton, colza) 	| 22% 	| 7% 	|
 | Ovins sur pied 	| 22% 	| 12% 	|
-| Bovins sur pied 	|  	|  	|
+| Bovins sur pied 	|  22% 	|  12%	|
 | Café et thé transformé 	| 22% 	| 12% 	|
-| Plantes et fleurs 	|  	|  	|
+| Plantes et fleurs 	|  22% 	|  12%	|
 | Produits édités et imprimés 	| 12% 	| 7% 	|
 | Pétrole lampant 	| 12% 	| 7% 	|
 | En hausse 	|  	|  	|
-| Riz importé 	|  	|  	|
-| Arachides coques 	|  	|  	|
+| Riz importé 	|  7% 	|  12%	|
+| Arachides coques 	|  7% 	|  12%	|
 | Autres farines, céréales transformées, sons, résidus de meunerie et produits amylacés 	| 7% 	| 12% 	|
-| Grosses réparations 	|  	|  	|
+| Grosses réparations 	|  7% 	|  12%	|
 | Poisson frais 	| 12% 	| 22% 	|
 | Pâtisserie de conservation, biscuits 	| 22% 	| 37% 	|
