@@ -2,11 +2,9 @@
 
 ## Système socio-fiscal sénégalais
 
-Le Code Général des Impôts (CGI) qui est en vigueur est celui du 31 décembre 2012 adopté suite à la réforme fiscale de 2013. Cependant, les données de l'ESPS-2011 que nous mobilisons pour évaluer la politique fiscale sont collectées en 2011 c'est-à-dire au moment où c'est le CGI de 2007 qui était en vigueur. Il est important de décrire aussi ce dernier code pour pouvoir reconstituer le revenu avant imposition pour pouvoir simuler le CGI de 2013 qui est en vigueur. C'est pour ça que dans la suite, nous adoptons une démarche qui compare les deux codes fiscales pour présenter le système fiscal Sénégalais.
+Le Code Général des Impôts (CGI) qui est en vigueur est celui du 31 décembre 2012 adopté suite à la réforme fiscale de 2013. Cependant, les données de l'ESPS-2011 que nous mobilisons pour évaluer la politique fiscale sont collectées en 2011 c'est-à-dire au moment où c'est le CGI de 2007 qui était en vigueur. Il est important de décrire aussi ce dernier code pour pouvoir reconstituer le revenu avant imposition pour pouvoir simuler le CGI de 2013 qui est en vigueur. C'est pour ça que dans la suite, nous adoptons une démarche qui présente la réforme fiscale afin d'avoir des éléments des deux codes fiscales.
 
 I.	Présentation synthétique de la réforme fiscale
-
-La réforme fiscale de 2013 à travers le code général des impôts du 31 décembre 2012 répond à plusieurs insuffisances de l’ancien dispositif fiscal. Parmi ces insuffisances, on peut citer les règles de calcul de l’impôt très complexes et l’existence d’une multitude de régimes dérogatoires disséminés à travers des textes diverses (code minier, code pétrolier, code des investissements, etc.) qui posent des problèmes de lisibilité et de cohérence. Cette reforme concerne les taxes directes, les taxes indirectes ainsi que les taxes sur les activités financières. 
 
 I.1. Taxes directes
 
@@ -14,11 +12,22 @@ Les taxes directes comprennent l’impôt prélevé sur les sociétés et l’im
 
 - Impôt sur les sociétés
 
-L’impôt sur les sociétés s’applique sur les bénéfices des sociétés anonymes et des sociétés à responsabilité limitée à l’exception des sociétés unipersonnelles à responsabilité limitée où l’associé unique est une personne physique (article 4, CGI 2012). De même, les sociétés civiles ou les établissements publics qui se livrent à une activité de caractère industriel ou commercial (article 4, CGI 2012) sont également soumises à cet impôt. En revanche, les sociétés qui poursuivent un objectif social sont exemptées de l’impôt sur les sociétés (voir article 5 du CGI 2012). Les changements intervenus dans le CGI 2012 par rapport à celui de 2007 concernent le taux de l'impôt sur les sociétés et le calcul de l'impôt minimum forfaitaire. 
+L’impôt sur les sociétés s’applique sur les bénéfices (article 4, CGI 2012):
+*  des sociétés anonymes 
+*  des sociétés à responsabilité limitée à l’exception des sociétés unipersonnelles à responsabilité limitée où l’associé unique est une personne physique (article 4, CGI 2012)
+* des sociétés civiles ou les établissements publics qui se livrent à une activité de caractère industriel ou commercial (article 4, CGI 2012) sont également soumises à cet impôt. 
+
+En revanche, les sociétés qui poursuivent un objectif social sont exemptées de l’impôt sur les sociétés (voir article 5 du CGI 2012). 
+
+Les changements intervenus dans le CGI 2012 par rapport à celui de 2007 concernent le taux de l'impôt sur les sociétés et le calcul de l'impôt minimum forfaitaire. 
 
 1. Le taux d’imposition qui était de 25 % dans l’ancien code (article 19, CGI 2007) est passé à 30 % dans le nouveau code général des impôts (article 36, CGI 2012). 
 
-2. Lorsque les sociétés et les personnes morales passibles de l’impôt sur le revenu sont déficitaires ou si leurs résultats ne permettent pas de générer un impôt sur les sociétés supérieur à 500 000 francs CFA, un impôt minimum forfaitaire (IMF) sur le chiffre d’affaires hors taxe est appliqué. Il représente 0,5% du chiffre d'affaire hors taxe et ne peut en aucun  cas, être ni inférieur  à 500 000 francs CFA ni supérieur à 5 000 000  francs CFA (articles 38, 39 CGI 2012). Dans l'ancien code (article 24, CGI 2007), l'IMF était un montant  forfaitaire qui varie en fonction du chiffre (tableau 3.1 ). 
+2. Lorsque les sociétés et les personnes morales passibles de l’impôt sur le revenu sont déficitaires ou si leurs résultats ne permettent pas de générer un impôt sur les sociétés supérieur à 500 000 francs CFA, un impôt minimum forfaitaire (IMF) sur le chiffre d’affaires hors taxe est appliqué. 
+
+Il représente 0,5% du chiffre d'affaire hors taxe et ne peut en aucun  cas, être ni inférieur  à 500 000 francs CFA ni supérieur à 5 000 000  francs CFA (articles 38, 39 CGI 2012). 
+
+Dans l'ancien code (article 24, CGI 2007), l'IMF était un montant  forfaitaire qui varie en fonction du chiffre (tableau 3.1 ). 
 
 Tableau 3.1 : Impôt minimum forfaitaire
 
@@ -33,11 +42,6 @@ Tableau 3.1 : Impôt minimum forfaitaire
 
 L’impôt sur les revenus des personnes physiques est calculé sur la base du revenu imposable global du contribuable constitué par les revenus fonciers, les bénéfices industriels et commerciaux, les bénéfices non commerciaux et revenus assimilés, les bénéfices de l’exploitation agricole, les revenus des capitaux mobiliers ainsi que les salaires et retraites. 
 
-
-Dans le CGI de 2007, l’IRPP représente la somme d’un droit proportionnel et d’un droit progressif (article 104, CGI 2007). Le droit proportionnel est différent selon le type de revenu. Il est fixé à 0% pour les salaires inférieurs à 700 000 FCFA et à 11% pour les salaires supérieurs qui dépassent 700 000 FCFA. Ce taux est par ailleurs de 20% pour les revenus fonciers. 
-
-En ce qui concerne les revenus des capitaux, il est prélevé un taux de 10% pour les produits des actions, parts sociales et parts d’intérêts des sociétés civiles, 13% pour les obligations, 15% pour les lots, 16% pour les autres revenus notamment les jetons de présence et autres rémunérations d’administrateurs ainsi que les revenus des créances, dépôts et cautionnements et 8% pour les intérêts, arrérages et autres produits des comptes de dépôts et des comptes courants ouverts dans une banque, un agent de change, un courtier valeurs mobilières et des comptables du trésor.
-
 **Trois modifications majeures ont été introduites à la suite de la réforme. **
 
 La **première modification** est relative au calcul de l’impôt sur les salaires et les retraites. 
@@ -47,7 +51,7 @@ Dans le CGI de 2007, l’IRPP sur les salaires représente la somme d’un droit
 En ce qui concerne les revenus des capitaux, il est prélevé un taux de 10% pour les produits des actions, parts sociales et parts d’intérêts des sociétés civiles, 13% pour les obligations, 15% pour les lots, 16% pour les autres revenus notamment les jetons de présence et autres rémunérations d’administrateurs ainsi que les revenus des créances, dépôts et cautionnements et 8% pour les intérêts, arrérages et autres produits des comptes de dépôts et des comptes courants ouverts dans une banque, un agent de change, un courtier valeurs mobilières et des comptables du trésor.
 
 
-Dans le CGI de 2012, le droit proportionnel est supprimé. L’IRPP sur les salaires est uniquement calculé sur la base d’un droit progressif. Ensuite, le barème de ce droit est différent d’un code à un autre. Dans l’ancien code, le barème du droit progressif est appliqué au salaire imposable divisé par un certain nombre de parts en fonction de la situation familiale (article 105, CGI 2007). Dans le CGI de 2012 (article 173, CGI 2012) en revanche, le barème est appliqué directement au salaire imposable avec notamment moins de tranches (tableau 3.2). 
+Dans le CGI de 2012, le droit proportionnel est supprimé. L’IRPP sur les salaires est uniquement calculé sur la base d’un droit progressif. Ensuite, le barème de ce droit est différent d’un code à un autre. Dans l’ancien code, le barème du droit progressif est appliqué au salaire imposable divisé par un certain nombre de parts en fonction de la situation familiale (article 105, CGI 2007). Dans le CGI de 2012 (article 173, CGI 2012) par contre, le barème est appliqué directement au salaire imposable avec notamment moins de tranches (tableau 3.2). 
 
 Tableau 3.2 : Droit progressif
 
@@ -67,7 +71,9 @@ Tableau 3.2 : Droit progressif
 |NB: le montant de l’impôt ne peut excéder 50% du revenu imposable en aucun cas.| |NB : le montant de l’impôt ne peut excéder 40% du revenu imposable en aucun cas.|
 Source : DGID/MEF
 
-Enfin, les charges de famille sont prises en compte différemment dans le calcul de l’IRPP sur les salaires dans le nouveau code. Avant la réforme, la prise en compte des charges de famille consiste à diviser le salaire imposable par le nombre de parts compte tenu de la situation de famille. Alors qu’après la réforme, un taux de réduction sur le montant d’impôt (avec des bornes min et max) est appliqué en fonction de la situation familiale du contribuable. Le tableau 3.4 présente les taux de réduction d’impôt introduits à la suite de la réforme. 
+Enfin, les charges de famille sont prises en compte différemment dans le calcul de l’IRPP sur les salaires dans le nouveau code. Avant la réforme (art 105, CGI 2007), la prise en compte des charges de famille consiste à diviser le salaire imposable par le nombre de parts compte tenu de la situation de famille. Alors qu’après la réforme (art 174, CGI 2012), un taux de réduction sur le montant d’impôt (avec des bornes min et max) est appliqué en fonction du nombre de parts. Le nombre de parts ne peut excéder 5. 
+
+Le tableau 3.4 présente les taux de réduction d’impôt introduits à la suite de la réforme. 
 
 Tableau 3.3: Taux de réduction d’impôt pour charges de famille
 
