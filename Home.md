@@ -114,7 +114,7 @@ Tableau 3.3: Taux de réduction d’impôt pour charges de famille
 |Célibataire ou divorcé ayant 7 enfants en charge | 4,5 | 40 | 700 000 | 2 755 000|
 |Marié ou veuf ayant 7 enfants en charge | 5 |45 |800 000 |3 180 000|
 |Célibataire ou divorcé ayant 8 enfants en charge |5 | 45 | 800 000 | 3 180 000 |
-|NB : Le salaire imposable est obtenu après déduction : abattement proportionnel de 13,2% (pour cotisations obligatoires voir article 99 b. CGI 2007) et abattement forfaitaire de 700 000 FCFA pour le droit proportionnel (voir art 111, CGI 2007). Pour les pensions de retraite l'abattement est égal à 1/3 de la pension (voir art 96 CGI 2007)|  | NB : Le salaire imposable est obtenu après déduction : abattement proportionnel de 30% avec un plafond de 900 000 fcfa  (pour cotisations obligatoires voir article 168 b. CGI 2012)
+|NB :Avant la réforme, le salaire imposable est obtenu après déduction : abattement proportionnel de 13,2% (pour cotisations obligatoires voir article 99 b. CGI 2007) et abattement forfaitaire de 700 000 FCFA pour le droit proportionnel (voir art 111, CGI 2007). Pour les pensions de retraite l'abattement est égal à 1/3 de la pension (voir art 96 CGI 2007)|  | NB : Après la réforme, le salaire imposable est obtenu après déduction : abattement proportionnel de 30% avec un plafond de 900 000 fcfa  (pour cotisations obligatoires voir article 168 b. CGI 2012)
 
 La **deuxième modification** concerne la contribution globale unique (CGU) qui est un impôt prévu pour les catégories de contribuables dont le niveau d’activité est modeste. 
 
