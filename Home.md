@@ -103,7 +103,7 @@ Tableau 3.3: Taux de réduction d’impôt pour charges de famille
 |Marié ou veuf ayant 1 enfant en charge | 2 | 15 | 200 000 | 650 000|
 |Célibataire ou divorcé ayant 2 enfants en charge| 2 | 15 | 200 000 | 650 000 |
 | Marié ou veuf ayant 2 enfants en charge | 2,5 | 20 | 300 000 | 1 100 000 |
-|Célibataire ou divorcé ayant 3 enfants à charge | 2,5 | | 20 | 300 000 | 1 100 000 |
+|Célibataire ou divorcé ayant 3 enfants à charge | 2,5 | 20 | 300 000 | 1 100 000 |
 |Marié ou veuf ayant 3 enfants en charge | 3 | 25 | 400 000 | 1 650 000 |
 |Célibataire ou divorcé ayant 4 enfants en charge | 3 | 25 | 400 000 | 1 650 000 |
 | Marié ou veuf ayant 4 enfants en charge | 3,5 | 30 | 500 000 | 2 030 000 |
