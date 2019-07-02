@@ -14,5 +14,7 @@ Table 1: Unit cost estimate of education public service in Senegal
 | Total 	| 444.5 	| 2 274 541 	| 2 358 741 	| 179 402 	| 172 998 	|
 
 Sources: ESPS-2011, RNSE 2012, SES 2012, authors’ calculation.
+
 *RNSE 2012: National Report of Education Situation 2012, Education Ministry
+
 **SES 2012: Economic and Social Situation 2012, National agency of statistics and demographics.
