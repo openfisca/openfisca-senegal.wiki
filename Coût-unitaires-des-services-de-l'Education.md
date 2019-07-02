@@ -1,7 +1,3 @@
-Total government spending including investment and operating expenditures on education sector reaches 444.5 billion FCFA in 2011. This amount is divided across different categories. However, incident analysis of education benefit focuses only on preschool, elementary, middle and general secondary as well as tertiary (408.1 billion FCFA) because the available information in ESPS-2011 does not allow to identify users of other service categories. Total number of users of the service identified is estimated at 2.4 million in ESPS-2011. This figure seems equivalent to the one of official sources such that National Report on Education Situation of 2012 (RNSE 2012) or Report on Economic and social situation of 2012 (SES 2012) which provides a number of users of 2.3 millions. Both ESPS-2011 estimates and official figures indicate that most of users belong to elementary category followed by Middle and secondary category. However, if the two information sources provide a similar size of Preschool and elementary users, the number of middle and secondary users is higher in the ESPS-2011 than the one provided by the official sources. Conversely, the size of tertiary users is lower in the ESPS-2011 in comparison to official sources. 
-
-
-The difference in the number of users between the two information sources rises the question of the choice of the estimate of size of the users between the ESPS-2011 and the official sources for the calculation of unit cost. First method to calculate unit cost is to use figures of users from official source (method 1). The inconvenient of this method is that it does not ensure consistency with the official amount of government spending on education. Table A1 shows that the multiplication of the unit cost following method 2 by the number of users yields a total cost of education services equal to 425 billion FCFA while the targeted amount is 408 billion FCFA. Second method to estimate unit cost consists in using the number of users calculated from ESPS-2011 (method 2). In the following, the second method is selected because it allows to maintain consistency with the official amount of government expenditure on education. However, we have to keep in mind that unit cost of Middle and general secondary is likely to be underestimated while the tertiary unit cost is potentially overestimated.
 
 Table 1: Unit cost estimate of education public service in Senegal
 
@@ -16,3 +12,7 @@ Table 1: Unit cost estimate of education public service in Senegal
 | Non formal training 	| 0.9 	| _ 	| _ 	| _ 	| _ 	|
 | Administrative management 	| 7.5 	| _ 	| _ 	| _ 	| _ 	|
 | Total 	| 444.5 	| 2 274 541 	| 2 358 741 	| 179 402 	| 172 998 	|
+
+Sources: ESPS-2011, RNSE 2012, SES 2012, authors’ calculation.
+*RNSE 2012: National Report of Education Situation 2012, Education Ministry
+**SES 2012: Economic and Social Situation 2012, National agency of statistics and demographics.
