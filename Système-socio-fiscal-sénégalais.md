@@ -27,7 +27,7 @@ Les changements intervenus dans le CGI 2012 par rapport à celui de 2007 concern
 
 Il représente 0,5% du chiffre d'affaire hors taxe et ne peut en aucun  cas, être ni inférieur  à 500 000 francs CFA ni supérieur à 5 000 000  francs CFA (articles 38, 39 CGI 2012). 
 
-Dans l'ancien code (article 24, CGI 2007), l'IMF était un montant  forfaitaire qui varie en fonction du chiffre (tableau 3.1 ). 
+Dans l'ancien code (article 24, CGI 2007), l'IMF est un montant  forfaitaire qui varie en fonction du chiffre (tableau 3.1 ). 
 
 Tableau 3.1 : Impôt minimum forfaitaire
 
