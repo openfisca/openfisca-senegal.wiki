@@ -211,6 +211,10 @@ La **troisième modification** est l’introduction de la contribution globale f
 
 En aucun cas, le montant de la contribution globale foncière ne peut être inférieur à 50 000 FCFA. 
 
+### Retenu à la source
+
+Par ailleurs tout exploitant individuel non soumis au régime réel paie une retenue à la source. Le taux est fixé à 5% du montant brut hors taxe des sommes versées ou produits reçus. Ce taux n'a pas changé suite à la reforme.
+
 ### Taxes indirectes avant et après la réforme de 2012
 
 Le tableau 3.8 montre les modifications de la fiscalité indirecte. 
