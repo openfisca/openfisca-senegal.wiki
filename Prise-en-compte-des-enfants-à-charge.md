@@ -28,6 +28,6 @@ Ce sont les enfants mineurs ou infirmes ou âgé de moins de 25 ans lorsque ceux
 
 ## Calcul nombre de parts pour les parents
 
-[] Chaque enfant donne droit à une demi-part au profit de chacun des parents
-
+* Chaque enfant donne droit à une demi-part au profit de chacun des parents (art. 174-2).
+* Lorsque un seul conjoint dispose de revenus imposables, il lui est attribué une demi-part supplémentaire (art. 174-3).
 
