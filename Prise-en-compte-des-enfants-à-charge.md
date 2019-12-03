@@ -1,6 +1,6 @@
 * Définition d'un enfant à charge
 
-Ce sont les enfants mineurs ou infirmes ou âgé de moins de 25 ans lorsque ceux-ci sont étudiants.
+Ce sont les enfants mineurs ou infirmes ou âgé de moins de 25 ans lorsque ceux-ci sont étudiants (art 177).
 
 * Réduction d'impôt pour charges de famille
 
