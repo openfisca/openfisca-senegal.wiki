@@ -1,10 +1,10 @@
-# Définition en à charge
+* Définition en à charge
 
 Ce sont les enfants mineurs ou infirmes ou âgé de moins de 25 ans lorsque ceux-ci sont étudiants.
 
-# Réduction d'impôt pour charges de famille
+* Réduction d'impôt pour charges de famille
 
-## Tableau 1: Taux de réduction d’impôt pour charges de famille
+ Tableau 1: Taux de réduction d’impôt pour charges de famille
 
 | | Nombre de parts | Taux de réduction (%) | Montant minimum de réduction | Montant maximum de réduction |
 |--|---|--|--|---|
@@ -25,8 +25,6 @@ Ce sont les enfants mineurs ou infirmes ou âgé de moins de 25 ans lorsque ceux
 |Célibataire ou divorcé ayant 7 enfants en charge | 4,5 | 40 | 700 000 | 2 755 000|
 |Marié ou veuf ayant 7 enfants en charge | 5 |45 |800 000 |3 180 000|
 |Célibataire ou divorcé ayant 8 enfants en charge |5 | 45 | 800 000 | 3 180 000 |
-
-## Calcul nombre de parts pour les parents
 
 * Chaque enfant donne droit, de façon égale, à une demi-part au profit de chacun des parents (art. 174-2).
 * Lorsque un seul conjoint dispose de revenus imposables, il lui est attribué une demi-part supplémentaire (art. 174-3).
