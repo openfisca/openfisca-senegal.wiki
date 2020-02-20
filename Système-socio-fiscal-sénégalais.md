@@ -4,6 +4,8 @@
 
 Le Code Général des Impôts (CGI) qui est en vigueur est celui du 31 décembre 2012 adopté suite à la réforme fiscale de 2013. Cependant, les données de l'ESPS-2011 que nous mobilisons pour évaluer la politique fiscale sont collectées en 2011 c'est-à-dire au moment où c'est le CGI de 2007 qui était en vigueur. Il est important de décrire aussi ce dernier code pour pouvoir reconstituer le revenu avant imposition pour pouvoir simuler le CGI de 2013 qui est en vigueur. C'est pour ça que dans la suite, nous adoptons une démarche qui présente la réforme fiscale afin d'avoir des éléments des deux codes fiscales. L'ensemble des recettes fiscales collectées par le gouvernement est disponible sous sous forme d'un fichier [Excel](https://github.com/openfisca/openfisca-senegal/blob/master/openfisca_senegal/assets/General%20government%20budget_Mouk.xlsx) ou [csv](https://github.com/openfisca/openfisca-senegal/blob/master/openfisca_senegal/assets/General%20government%20budget_Mouk.csv). 
 
+Voir aussi http://www.impotsetdomaines.gouv.sn/fr/fiscalite
+
 ## Présentation synthétique de la réforme fiscale
 
 ### Taxes directes
