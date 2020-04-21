@@ -1,6 +1,6 @@
 # Inversion des revenus
 
-## Inversion des salaires
+## Inversion des salaires
 
 ### Rappel des concepts
 
